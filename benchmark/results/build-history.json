@@ -254,6 +254,23 @@
         "gzipped": -7964
       },
       "vueVersion": "3.6.0-beta.9"
+    },
+    {
+      "timestamp": "2026-12-25T16:58:42.794Z",
+      "mode": "benchmark",
+      "vapor": {
+        "raw": 73982,
+        "gzipped": 27894
+      },
+      "classic": {
+        "raw": 89969,
+        "gzipped": 34672
+      },
+      "delta": {
+        "raw": -15987,
+        "gzipped": -6778
+      },
+      "vueVersion": "3.6.0-rc.21"
     }
   ]
 }
